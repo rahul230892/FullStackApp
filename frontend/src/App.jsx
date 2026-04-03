@@ -4,6 +4,7 @@ import viteLogo from '/vite.svg'
 import './App.css'
 
 function App() {
+  // Docker-test comment
   const [count, setCount] = useState(0)
 
   return (
